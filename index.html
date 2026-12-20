@@ -130,7 +130,7 @@ document.getElementById('enquiryForm').addEventListener('submit',e=>{
  const subject=encodeURIComponent('AllEvents Hub enquiry: '+document.getElementById('eventField').value);
  const body=encodeURIComponent('Name: '+document.getElementById('fullName').value+'\nEmail: '+document.getElementById('email').value+'\nCity: '+document.getElementById('cityField').value+'\n\nPlease contact me about this enquiry.');
  // Replace this placeholder with a business email you control before publishing.
- window.location.href='mailto: italojnr12@gmail.com?subject='+subject+'&body='+body;
+ window.location.href='mailto:italojnr12@gmail.com?subject='+subject+'&body='+body;
 });
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
