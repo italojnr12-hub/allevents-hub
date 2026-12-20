@@ -92,7 +92,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <input id="email" type="email" placeholder="Email address" required>
 <input id="cityField" placeholder="Your city / state">
 <button class="btn" type="submit">Prepare email enquiry</button>
-<p class="notice">This demo does not submit or store your details. It opens your email app with a draft addressed to the site owner once you configure the contact email in the code.</p>
+<p class="notice">.</p>
 </form></div></div>
 
 <script>
@@ -130,7 +130,7 @@ document.getElementById('enquiryForm').addEventListener('submit',e=>{
  const subject=encodeURIComponent('AllEvents Hub enquiry: '+document.getElementById('eventField').value);
  const body=encodeURIComponent('Name: '+document.getElementById('fullName').value+'\nEmail: '+document.getElementById('email').value+'\nCity: '+document.getElementById('cityField').value+'\n\nPlease contact me about this enquiry.');
  // Replace this placeholder with a business email you control before publishing.
- window.location.href='mailto:YOUR-BUSINESS-EMAIL@example.com?subject='+subject+'&body='+body;
+ window.location.href='mailto: italojnr12@gmail.com?subject='+subject+'&body='+body;
 });
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
